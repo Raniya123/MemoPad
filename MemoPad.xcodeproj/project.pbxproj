@@ -1,0 +1,471 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		45120A80F1922E1F4BB186D9 /* StartRecordingIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C6D1061598AE5F049584E2E /* StartRecordingIntent.swift */; };
+		4774597E8E8432CC41F1ECE7 /* EncryptionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61EB3F32C5DB4B196B1CB803 /* EncryptionViewModel.swift */; };
+		4AA2B6994ADD053BF2E5F94F /* MemoPadWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C80BF7CE6A81DC8FCB4D035 /* MemoPadWidget.swift */; };
+		64741693A06E7192C921D635 /* MemoPadApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC6FCF261BE7FA132E6378CC /* MemoPadApp.swift */; };
+		64BFA047776E9094795F66FF /* MemoPadWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E538F46FCB8A3D0CA859978 /* MemoPadWidgetView.swift */; };
+		7302E7B40799A3840C4386BE /* CryptoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A918036C7C94FA90285D4B61 /* CryptoService.swift */; };
+		92765165C1325E6D4F8470B2 /* EncryptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD8E70ADBC2F3F274DF2C268 /* EncryptionView.swift */; };
+		D845577BF1FB76FE9819F338 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9215BB8B337D5406DE8EE324 /* SharedStore.swift */; };
+		DCC6CCE283A96E975EB738D8 /* MemoPadWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78F19337E0910726D383966A /* MemoPadWidgetBundle.swift */; };
+		E96488768F874711C443265B /* StartRecordingIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C6D1061598AE5F049584E2E /* StartRecordingIntent.swift */; };
+		F59EFF2C6010B28300411437 /* MemoPadWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A423FE85B9D529386924AD64 /* MemoPadWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FD3482B754FF4910EDECF75A /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9215BB8B337D5406DE8EE324 /* SharedStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FC3CE628591968972D0D0557 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B11F4343310EDEA3FA96D5E1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C3804820F6583F5B40C7C471;
+			remoteInfo = MemoPadWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CD72CE76F088D9D1031ED109 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F59EFF2C6010B28300411437 /* MemoPadWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0B633FB3D4BAB7A4B01013EA /* MemoPadWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MemoPadWidget.entitlements; sourceTree = "<group>"; };
+		1C80BF7CE6A81DC8FCB4D035 /* MemoPadWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoPadWidget.swift; sourceTree = "<group>"; };
+		47E1BE03416863312FF93DBF /* MemoPad.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MemoPad.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5C6D1061598AE5F049584E2E /* StartRecordingIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartRecordingIntent.swift; sourceTree = "<group>"; };
+		61EB3F32C5DB4B196B1CB803 /* EncryptionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EncryptionViewModel.swift; sourceTree = "<group>"; };
+		6F109F5BA6BA1FC84DDB672F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		78F19337E0910726D383966A /* MemoPadWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoPadWidgetBundle.swift; sourceTree = "<group>"; };
+		9215BB8B337D5406DE8EE324 /* SharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedStore.swift; sourceTree = "<group>"; };
+		9E538F46FCB8A3D0CA859978 /* MemoPadWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoPadWidgetView.swift; sourceTree = "<group>"; };
+		A423FE85B9D529386924AD64 /* MemoPadWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MemoPadWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A918036C7C94FA90285D4B61 /* CryptoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoService.swift; sourceTree = "<group>"; };
+		CD8E70ADBC2F3F274DF2C268 /* EncryptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EncryptionView.swift; sourceTree = "<group>"; };
+		DC6FCF261BE7FA132E6378CC /* MemoPadApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoPadApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0D17EA0D3BA3836FEA7B0914 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A918036C7C94FA90285D4B61 /* CryptoService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2824DBC45A349F405DE62367 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DC6FCF261BE7FA132E6378CC /* MemoPadApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		438FF77561ECD6B4F24BFB9A /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				5C6D1061598AE5F049584E2E /* StartRecordingIntent.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		712A8AEA217F007EBB45F3AE /* MemoPadWidget */ = {
+			isa = PBXGroup;
+			children = (
+				6F109F5BA6BA1FC84DDB672F /* Info.plist */,
+				0B633FB3D4BAB7A4B01013EA /* MemoPadWidget.entitlements */,
+				1C80BF7CE6A81DC8FCB4D035 /* MemoPadWidget.swift */,
+				78F19337E0910726D383966A /* MemoPadWidgetBundle.swift */,
+				9E538F46FCB8A3D0CA859978 /* MemoPadWidgetView.swift */,
+			);
+			path = MemoPadWidget;
+			sourceTree = "<group>";
+		};
+		9CD73F6C361A1C0E2E21FDCA /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				D22CB0031A60D696D841101F /* Encryption */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		D22CB0031A60D696D841101F /* Encryption */ = {
+			isa = PBXGroup;
+			children = (
+				CD8E70ADBC2F3F274DF2C268 /* EncryptionView.swift */,
+				61EB3F32C5DB4B196B1CB803 /* EncryptionViewModel.swift */,
+			);
+			path = Encryption;
+			sourceTree = "<group>";
+		};
+		DCC70A5928BDFA532D9DF3A8 = {
+			isa = PBXGroup;
+			children = (
+				9215BB8B337D5406DE8EE324 /* SharedStore.swift */,
+				2824DBC45A349F405DE62367 /* App */,
+				9CD73F6C361A1C0E2E21FDCA /* Features */,
+				438FF77561ECD6B4F24BFB9A /* Intents */,
+				712A8AEA217F007EBB45F3AE /* MemoPadWidget */,
+				0D17EA0D3BA3836FEA7B0914 /* Services */,
+				FD4590CC8B5DCB377BA9DD8E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FD4590CC8B5DCB377BA9DD8E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				47E1BE03416863312FF93DBF /* MemoPad.app */,
+				A423FE85B9D529386924AD64 /* MemoPadWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C3804820F6583F5B40C7C471 /* MemoPadWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F05049C1A089E062F63824C2 /* Build configuration list for PBXNativeTarget "MemoPadWidget" */;
+			buildPhases = (
+				F342ACBD7D11C6B9381CB58F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MemoPadWidget;
+			packageProductDependencies = (
+			);
+			productName = MemoPadWidget;
+			productReference = A423FE85B9D529386924AD64 /* MemoPadWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F6E109E6F70F019B85FF38CC /* MemoPad */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 21C4DC873BD3B479E6BB1902 /* Build configuration list for PBXNativeTarget "MemoPad" */;
+			buildPhases = (
+				8660E21F22F88758C512E1A8 /* Sources */,
+				CD72CE76F088D9D1031ED109 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C63CFFB01AB71B64574F4803 /* PBXTargetDependency */,
+			);
+			name = MemoPad;
+			packageProductDependencies = (
+			);
+			productName = MemoPad;
+			productReference = 47E1BE03416863312FF93DBF /* MemoPad.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B11F4343310EDEA3FA96D5E1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = EE7A4C020FB66F9B758462BF /* Build configuration list for PBXProject "MemoPad" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DCC70A5928BDFA532D9DF3A8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FD4590CC8B5DCB377BA9DD8E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F6E109E6F70F019B85FF38CC /* MemoPad */,
+				C3804820F6583F5B40C7C471 /* MemoPadWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8660E21F22F88758C512E1A8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7302E7B40799A3840C4386BE /* CryptoService.swift in Sources */,
+				92765165C1325E6D4F8470B2 /* EncryptionView.swift in Sources */,
+				4774597E8E8432CC41F1ECE7 /* EncryptionViewModel.swift in Sources */,
+				64741693A06E7192C921D635 /* MemoPadApp.swift in Sources */,
+				D845577BF1FB76FE9819F338 /* SharedStore.swift in Sources */,
+				45120A80F1922E1F4BB186D9 /* StartRecordingIntent.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F342ACBD7D11C6B9381CB58F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4AA2B6994ADD053BF2E5F94F /* MemoPadWidget.swift in Sources */,
+				DCC6CCE283A96E975EB738D8 /* MemoPadWidgetBundle.swift in Sources */,
+				64BFA047776E9094795F66FF /* MemoPadWidgetView.swift in Sources */,
+				FD3482B754FF4910EDECF75A /* SharedStore.swift in Sources */,
+				E96488768F874711C443265B /* StartRecordingIntent.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C63CFFB01AB71B64574F4803 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C3804820F6583F5B40C7C471 /* MemoPadWidget */;
+			targetProxy = FC3CE628591968972D0D0557 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		02C772F8A4BFBB3615AF7A8D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = MemoPadWidget/MemoPadWidget.entitlements;
+				INFOPLIST_FILE = MemoPadWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.memopad.MemoPad.MemoPadWidget;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = WIDGET_EXTENSION;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		16E0BD6836F762028A221446 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = MemoPad/MemoPad.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = MemoPad/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.memopad.MemoPad;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		52113C7DAF0AC25635797612 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = MemoPadWidget/MemoPadWidget.entitlements;
+				INFOPLIST_FILE = MemoPadWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.memopad.MemoPad.MemoPadWidget;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = WIDGET_EXTENSION;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A2AB0A7371A38D55722E0306 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CB7F933D5F8068E711CAB8B0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D3FD031BB9EB4D8249D3E1AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = MemoPad/MemoPad.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = MemoPad/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.memopad.MemoPad;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		21C4DC873BD3B479E6BB1902 /* Build configuration list for PBXNativeTarget "MemoPad" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3FD031BB9EB4D8249D3E1AB /* Debug */,
+				16E0BD6836F762028A221446 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EE7A4C020FB66F9B758462BF /* Build configuration list for PBXProject "MemoPad" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2AB0A7371A38D55722E0306 /* Debug */,
+				CB7F933D5F8068E711CAB8B0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F05049C1A089E062F63824C2 /* Build configuration list for PBXNativeTarget "MemoPadWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				02C772F8A4BFBB3615AF7A8D /* Debug */,
+				52113C7DAF0AC25635797612 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B11F4343310EDEA3FA96D5E1 /* Project object */;
+}

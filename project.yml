@@ -1,0 +1,57 @@
+name: MemoPad
+options:
+  bundleIdPrefix: com.memopad
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+
+targets:
+  MemoPad:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+      - path: Features
+      - path: Services
+      - path: Intents
+      - path: SharedStore.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.memopad.MemoPad
+        INFOPLIST_FILE: MemoPad/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+    entitlements:
+      path: MemoPad/MemoPad.entitlements
+    dependencies:
+      - target: MemoPadWidget
+        embed: true
+
+  MemoPadWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: MemoPadWidget
+      - path: Intents
+      - path: SharedStore.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.memopad.MemoPad.MemoPadWidget
+        INFOPLIST_FILE: MemoPadWidget/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: WIDGET_EXTENSION
+    entitlements:
+      path: MemoPadWidget/MemoPadWidget.entitlements
+
+schemes:
+  MemoPad:
+    build:
+      targets:
+        MemoPad: all
+    run:
+      config: Debug
